@@ -1,0 +1,53 @@
+###############################################################################
+# Build artifacts
+###############################################################################
+
+# Object files and compiled binaries
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.pdb
+*.ilk
+
+# Generated index/binary from this project
+index
+index.exe
+
+# Build / intermediate directories
+obj/
+build/
+bin/
+
+###############################################################################
+# Editor / IDE files
+###############################################################################
+
+# VS Code / Cursor
+.vscode/
+.history/
+
+# JetBrains / CLion
+.idea/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+*.vcxproj*
+*.sln
+
+###############################################################################
+# System files
+###############################################################################
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
